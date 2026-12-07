@@ -1,87 +1,89 @@
 # Instagram 投稿別インサイト
 
-最終更新：2026年12月6日 19:00　／　取得件数：79件
+最終更新：2026年12月7日 19:00　／　取得件数：81件
 
 | # | 投稿日 | 種類 | 投稿 | 内容 | 閲覧数 | リーチ | いいね | コメント | 保存 | シェア | 反応数 |
 |---:|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 12/5 | REELS | [投稿を見る](https://www.instagram.com/reel/DgkJ4grRYc4/) |  | 550 | 346 | 5 | 0 | 0 | 0 | 5 |
-| 2 | 12/3 | REELS | [投稿を見る](https://www.instagram.com/reel/DgexB50Js5q/) | ＼ ジムで美容まで楽しめるって知ってた？🪞✨ ／ フィットイージー宮崎大橋店の 「… | 1,069 | 617 | 12 | 0 | 2 | 0 | 14 |
-| 3 | 12/3 | REELS | [投稿を見る](https://www.instagram.com/reel/DgevykPRDSB/) | ＼ トレーニングするならフィットイージー！💪 ／ 初心者から上級者まで、快適にトレ… | 1,410 | 923 | 20 | 0 | 0 | 0 | 20 |
-| 4 | 12/1 | FEED | [投稿を見る](https://www.instagram.com/p/DgZcPSBRu2u/) | 【12/12(土)・19(土)は特別無料開放DAY🎉】 「ジムってどんな雰囲気なん… | 810 | 343 | 4 | 0 | 2 | 0 | 6 |
-| 5 | 11/29 | FEED | [投稿を見る](https://www.instagram.com/p/DgUgeuWRvA3/) | 📢【11月入会キャンペーン終了まであと2日‼️】 大好評の11月入会キャンペーンも… | 452 | 202 | 3 | 0 | 0 | 0 | 3 |
-| 6 | 11/28 | FEED | [投稿を見る](https://www.instagram.com/p/DgOt0-jxUxU/) | 【本日開催！】特別無料開放DAYのお知らせ✨ 本日 11月28日(土) は、FIT-… | 536 | 251 | 6 | 0 | 0 | 0 | 6 |
-| 7 | 11/27 | FEED | [投稿を見る](https://www.instagram.com/p/DgOtorDRw2b/) | 向け） 【いよいよ明日開催！】特別無料開放DAYのお知らせ✨ 明日 11月28日(土… | 675 | 307 | 6 | 0 | 1 | 0 | 7 |
-| 8 | 11/23 | REELS | [投稿を見る](https://www.instagram.com/reel/DgEsgb_xrXE/) | 🐰 うさぎをさがしてね！👀 FIT-EASYの館内に、うさぎたちが遊びに来たみた… | 1,623 | 749 | 30 | 0 | 0 | 0 | 30 |
-| 9 | 11/21 | FEED | [投稿を見る](https://www.instagram.com/p/DgAFUv0NGuH/) | 🎉 11月28日（土）特別無料開放のお知らせ！ FIT-EASY宮崎大橋店では、1… | 1,052 | 551 | 9 | 0 | 1 | 0 | 10 |
-| 10 | 11/20 | FEED | [投稿を見る](https://www.instagram.com/p/Df9NVa0tUV3/) | 最近寒くなってきましたが、みなさんいかがお過ごしですか？❄️ FIT-EASY宮崎大… | 929 | 413 | 13 | 0 | 1 | 0 | 14 |
-| 11 | 11/20 | FEED | [投稿を見る](https://www.instagram.com/p/Df8xUwvRQHu/) | カラオケルームに、サボンムスクのディフューザーを置きました🎤🌿 次にご利用の際は… | 518 | 215 | 6 | 0 | 0 | 0 | 6 |
-| 12 | 11/19 | FEED | [投稿を見る](https://www.instagram.com/p/Df6Q61HkT32/) | 💪 知っているだけで差がつく！筋トレ豆知識3選！ 🧠✨ こんにちは！ FIT-E… | 828 | 291 | 7 | 0 | 1 | 0 | 8 |
-| 13 | 11/18 | REELS | [投稿を見る](https://www.instagram.com/reel/Df3hq7IN_Ps/) | 📣爆速店内紹介 店内を一周してみました✨ こんなにたくさんマシンがあるんです…‼️… | 1,884 | 961 | 19 | 0 | 1 | 1 | 22 |
-| 14 | 11/16 | FEED | [投稿を見る](https://www.instagram.com/p/DfyYInKRKwX/) | 【保存版📍宮崎大橋店の館内ガイド】 「使ってみたい設備はどこ？」 「この番号のマシ… | 683 | 286 | 7 | 0 | 0 | 0 | 7 |
-| 15 | 11/15 | FEED | [投稿を見る](https://www.instagram.com/p/DftL_2Bt3el/) | 💪毎週水曜・土曜は筋トレセミナー！ 「このフォームで合ってる？」 「マシンの使い方… | 651 | 288 | 8 | 0 | 1 | 0 | 9 |
-| 16 | 11/15 | FEED | [投稿を見る](https://www.instagram.com/p/Dfv1ZRitHId/) | . 11/28(土)にマシンを無料開放しています🔥 たくさんの方に会えますことを心… | 1,428 | 485 | 10 | 0 | 0 | 0 | 11 |
-| 17 | 11/14 | FEED | [投稿を見る](https://www.instagram.com/p/DftKgRDx3TU/) | 📣本日開催！特別無料開放DAY💚 本日11月14日（土）は FIT-EASY宮崎… | 621 | 292 | 4 | 0 | 0 | 0 | 4 |
-| 18 | 11/13 | FEED | [投稿を見る](https://www.instagram.com/p/Dfq9TI8NsCd/) | 📣いよいよ明日！無料開放DAY💚 11月14日（土）は、FIT-EASY宮崎大橋… | 822 | 375 | 5 | 0 | 0 | 1 | 8 |
-| 19 | 11/11 | FEED | [投稿を見る](https://www.instagram.com/p/DflzVCzH18t/) | 【保存版📍宮崎大橋店の館内ガイド】 「使ってみたい設備はどこ？」 「この番号のマシ… | 1,893 | 687 | 14 | 0 | 3 | 0 | 17 |
-| 20 | 11/10 | REELS | [投稿を見る](https://www.instagram.com/reel/DfjtnjkNyIP/) | 14日土曜日、10：00〜20：00まで無料開放しています！ 皆様のご来店お待ちして… | 1,444 | 943 | 15 | 0 | 2 | 0 | 17 |
-| 21 | 11/8 | FEED | [投稿を見る](https://www.instagram.com/p/DfemLP0tRWa/) | 📣【11/14（土）・28（土）はマシン無料開放！】 非会員様も、ジムのマシンを無… | 859 | 417 | 4 | 0 | 0 | 0 | 5 |
-| 22 | 11/8 | REELS | [投稿を見る](https://www.instagram.com/reel/DfeIuLyR3Sc/) | こんにちは！fiteasy宮崎大橋店です！ 今日11月8日はVIVANT最終回という… | 1,889 | 1,253 | 27 | 0 | 3 | 0 | 34 |
-| 23 | 11/8 | FEED | [投稿を見る](https://www.instagram.com/p/Dfd-D_BRr16/) | ・ 11/14(土).28(土)の2日間マシンを無料開放しています🔥 これを機に一… | 860 | 433 | 6 | 0 | 1 | 0 | 7 |
-| 24 | 11/6 | FEED | [投稿を見る](https://www.instagram.com/p/DfYxMTkmIIn/) | 📣【11/14（土）・28（土）はマシン無料開放！】 非会員様も、ジムのマシンを無… | 693 | 330 | 4 | 0 | 1 | 0 | 5 |
-| 25 | 11/6 | FEED | [投稿を見る](https://www.instagram.com/p/DfYxMOjmJdj/) | 📣【11/14（土）・28（土）はマシン無料開放！】 非会員様も、ジムのマシンを無… | 660 | 328 | 5 | 0 | 1 | 0 | 7 |
-| 26 | 11/6 | FEED | [投稿を見る](https://www.instagram.com/p/DfYxMNWmDvf/) | 📣【11/14（土）・28（土）はマシン無料開放！】 非会員様も、ジムのマシンを無… | 532 | 272 | 2 | 0 | 1 | 0 | 3 |
-| 27 | 11/5 | FEED | [投稿を見る](https://www.instagram.com/p/DfWjkZYtSIe/) | ＼ジムデビューにうれしいプレゼント🎁／ ご入会いただいた方に ✨FIT-EASYオ… | 1,279 | 430 | 13 | 0 | 1 | 0 | 14 |
-| 28 | 11/4 | FEED | [投稿を見る](https://www.instagram.com/p/DfUC_ZvNatW/) | #フィットイージー #宮崎 #ジム #筋トレ #サウナ | 1,919 | 616 | 26 | 0 | 0 | 0 | 26 |
-| 29 | 11/3 | FEED | [投稿を見る](https://www.instagram.com/p/DfRJvoutxlA/) | 明日17時30分頃からトレーニングセミナーを開催いたします✨ スタッフがマシンの使い… | 768 | 303 | 2 | 0 | 0 | 0 | 3 |
-| 30 | 11/3 | FEED | [投稿を見る](https://www.instagram.com/p/DfQ-aD8N1JX/) | テレビで取材していただきました📺✨ FIT-EASY 宮崎大橋店の魅力をたっぷりと… | 1,224 | 577 | 15 | 0 | 1 | 0 | 18 |
-| 31 | 11/2 | FEED | [投稿を見る](https://www.instagram.com/p/DfOnSkrGPzQ/) | 📺✨ テレビ放送のお知らせ！ なんと！フィットイージー宮崎大橋店が MRT宮崎放送… | 994 | 478 | 12 | 0 | 2 | 1 | 16 |
-| 32 | 11/2 | FEED | [投稿を見る](https://www.instagram.com/p/DfOYvCZNu1j/) | 【女性専用エリアへの男性スタッフ等の入室について】 いつもFIT-EASY宮崎大橋店… | 687 | 343 | 4 | 0 | 0 | 0 | 4 |
-| 33 | 11/2 | FEED | [投稿を見る](https://www.instagram.com/p/DfOYqRGNxMl/) | 【女性予約制個室をご利用の皆さまへ🌿】 いつもFIT-EASY宮崎大橋店をご利用い… | 575 | 281 | 2 | 0 | 0 | 0 | 2 |
-| 34 | 11/1 | FEED | [投稿を見る](https://www.instagram.com/p/DfMhp3FNlmh/) | 🍁11月 入会キャンペーン🍁 FIT-EASY宮崎大橋店で、秋からジム習慣をはじ… | 1,081 | 396 | 14 | 0 | 1 | 1 | 17 |
-| 35 | 10/31 | REELS | [投稿を見る](https://www.instagram.com/reel/DfKIDFTNjzz/) |  | 574 | 429 | 6 | 0 | 1 | 0 | 7 |
-| 36 | 10/30 | REELS | [投稿を見る](https://www.instagram.com/reel/DfHX582NP0o/) | 📣 特別入会キャンペーン実施中！💪✨ フィットイージー宮崎大橋店では、お得に入会… | 1,946 | 925 | 21 | 0 | 2 | 0 | 24 |
-| 37 | 10/28 | REELS | [投稿を見る](https://www.instagram.com/reel/DfCQjjCNCG5/) | FIT-EASYvlog ~♪ 今日はFIT-EASY宮崎大橋店で過ごす1日をVlo… | 914 | 553 | 9 | 0 | 0 | 0 | 9 |
-| 38 | 10/24 | FEED | [投稿を見る](https://www.instagram.com/p/De32cIlmIKL/) | 🔥 永久割キャンペーン終了間近！！ 🔥 フィットイージー宮崎大橋店からのお知らせ… | 755 | 350 | 5 | 0 | 1 | 2 | 9 |
-| 39 | 10/24 | FEED | [投稿を見る](https://www.instagram.com/p/De32U32GCC1/) | 🔥 今なら最大17,886円が0円に！！ 🔥 フィットイージー宮崎大橋店から超お… | 832 | 389 | 7 | 0 | 2 | 2 | 12 |
-| 40 | 10/24 | FEED | [投稿を見る](https://www.instagram.com/p/De32U6MmP5O/) | 🚨 10月31日まで！入会するなら今がチャンス！ 🚨 フィットイージー宮崎大橋店… | 796 | 385 | 6 | 0 | 0 | 0 | 7 |
-| 41 | 10/23 | REELS | [投稿を見る](https://www.instagram.com/reel/De1dmJgNGyC/) | サウナに新アイテム〜！✌️ | 2,569 | 1,499 | 12 | 0 | 1 | 0 | 14 |
-| 42 | 10/23 | REELS | [投稿を見る](https://www.instagram.com/reel/De1YwrbN0c8/) | マシンの紹介です🙌🙌🙌🙌 | 1,988 | 953 | 19 | 0 | 0 | 0 | 19 |
-| 43 | 10/22 | REELS | [投稿を見る](https://www.instagram.com/reel/DeyRtp5xtoS/) | コメントでジムマシンの使い方わからなかったエピソードトーク教えて | 2,657 | 1,364 | 13 | 0 | 1 | 0 | 14 |
-| 44 | 10/22 | REELS | [投稿を見る](https://www.instagram.com/reel/DeyO3WlRLJ_/) | ここ、実はジムなんです。🧖‍♂️✨ フィットイージー宮崎大橋店のサウナをご紹介🎥… | 930 | 564 | 11 | 0 | 1 | 0 | 12 |
-| 45 | 10/21 | FEED | [投稿を見る](https://www.instagram.com/p/DewLaacNJzS/) |  | 785 | 360 | 6 | 0 | 0 | 0 | 6 |
-| 46 | 10/20 | REELS | [投稿を見る](https://www.instagram.com/reel/Detp08QNj41/) | ご使用後は、必ず元の位置にお戻しください。 皆さまが気持ちよくご利用いただけるよう、… | 1,982 | 1,090 | 12 | 0 | 1 | 1 | 14 |
-| 47 | 10/20 | REELS | [投稿を見る](https://www.instagram.com/reel/DetoWDKN11e/) | 🏋️‍♂️✨ FIT-EASY 宮崎大橋店 トレーニングだけじゃない！ 楽しみなが… | 2,531 | 1,207 | 27 | 0 | 1 | 0 | 28 |
-| 48 | 10/18 | FEED | [投稿を見る](https://www.instagram.com/p/Deob9qMtMHL/) | トイレのご利用についてのお願い いつもフィットイージーをご利用いただき、誠にありがと… | 805 | 401 | 4 | 0 | 0 | 0 | 4 |
-| 49 | 10/18 | REELS | [投稿を見る](https://www.instagram.com/reel/DeoWAjnxT3Q/) | こんにちは！フィットイージー宮崎大橋店です！ 🥤 今回はプロテインサーバーの使い方… | 1,135 | 782 | 7 | 0 | 0 | 0 | 8 |
-| 50 | 10/14 | FEED | [投稿を見る](https://www.instagram.com/p/DeeLi49n-3E/) | 📢女性会員の皆様に嬉しいお知らせです✨ ヘアアイロン導入しました！ トレーニング後… | 1,689 | 555 | 13 | 0 | 0 | 0 | 13 |
-| 51 | 10/14 | REELS | [投稿を見る](https://www.instagram.com/reel/Ded8u8Hx6hA/) | フィットイージー宮崎大橋店です✨ 今回はフィットビューティーのフォトケアの使用動画で… | 993 | 580 | 13 | 0 | 1 | 0 | 14 |
-| 52 | 10/14 | REELS | [投稿を見る](https://www.instagram.com/reel/Ded6giiRF3t/) | こんにちは！フィットイージー宮崎大橋店です✨ 今回はフィットビューティーのニードルヘ… | 822 | 551 | 6 | 0 | 0 | 0 | 6 |
-| 53 | 10/13 | FEED | [投稿を見る](https://www.instagram.com/p/DebZWUKxEdr/) | 🔥Tバーローイングマシン導入🔥 フィットイージー宮大橋店では、Tバーローイングマ… | 1,977 | 1,036 | 28 | 0 | 1 | 0 | 29 |
-| 54 | 10/12 | REELS | [投稿を見る](https://www.instagram.com/reel/DeYUKaFRWYK/) | 10月13日open！！ #フィットイージー #フィットイージー宮崎大橋店 | 1,784 | 928 | 22 | 0 | 1 | 1 | 24 |
-| 55 | 10/12 | FEED | [投稿を見る](https://www.instagram.com/p/DeYSmBOkfqi/) | fiteasy_miyazakiohashi こんにちは🌞 フィットイージー宮崎大… | 1,768 | 563 | 12 | 0 | 6 | 0 | 18 |
-| 56 | 10/4 | REELS | [投稿を見る](https://www.instagram.com/reel/DeDdLSSp_Bb/) | 🔥 BULL（ブル）のパワーラックを導入！ 🔥 フィットイージー宮崎大橋店では、… | 1,457 | 714 | 20 | 0 | 0 | 0 | 20 |
-| 57 | 10/4 | REELS | [投稿を見る](https://www.instagram.com/reel/DeDdCKSpdW4/) | 🔥 最新のSTAR TRAC（スタートラック）トレッドミル導入！ 🔥 フィットイ… | 1,088 | 619 | 9 | 0 | 0 | 2 | 12 |
-| 58 | 10/4 | REELS | [投稿を見る](https://www.instagram.com/reel/DeDc99FJQUc/) | 🔥 NAUTILUS（ノーチラス）マシン導入 🔥 フィットイージー宮崎大橋店では… | 1,258 | 734 | 10 | 0 | 4 | 0 | 14 |
-| 59 | 10/3 | REELS | [投稿を見る](https://www.instagram.com/reel/DeAzVI6N9CJ/) | 背中を追い込むなら、これ🔥 「M-TORTURE HIGH ROW」は、上から引き… | 1,619 | 996 | 14 | 0 | 2 | 0 | 16 |
-| 60 | 10/3 | REELS | [投稿を見る](https://www.instagram.com/reel/DeAzI1ht1Uc/) | 脚を本気で鍛えるなら🔥 M-TORTURE HACK SQUAT ハックスクワット… | 1,237 | 665 | 18 | 0 | 0 | 0 | 18 |
-| 61 | 10/3 | REELS | [投稿を見る](https://www.instagram.com/reel/DeAy2DGNBJ6/) | 胸の上部を狙って鍛えるなら🔥 M-TORTURE INCLINE CHEST PR… | 976 | 647 | 14 | 0 | 1 | 0 | 16 |
-| 62 | 10/2 | REELS | [投稿を見る](https://www.instagram.com/reel/Dd-Y1PnJgZ2/) | 🔥 PEC DEC FLY & REAR DELTOID 🔥 1台で胸と肩の後ろ… | 1,123 | 695 | 18 | 0 | 2 | 0 | 21 |
-| 63 | 10/2 | REELS | [投稿を見る](https://www.instagram.com/reel/Dd-Yx_KJjTn/) | 🔥 SEATED CHEST PRESS 🔥 胸をしっかり鍛えたい方におすすめの… | 1,115 | 736 | 14 | 0 | 2 | 0 | 17 |
-| 64 | 10/2 | REELS | [投稿を見る](https://www.instagram.com/reel/Dd-YwAjJceX/) | 🔥 STANDING LATERAL RAISE 🔥 肩を集中的に鍛えられる「ス… | 1,029 | 651 | 19 | 0 | 1 | 0 | 20 |
-| 65 | 9/26 | FEED | [投稿を見る](https://www.instagram.com/p/DdvZU6mFMMA/) | 🔥 こだわりのトレーニング環境を宮崎大橋に。 フィットイージー宮崎大橋店では、目的… | 916 | 465 | 9 | 0 | 0 | 0 | 9 |
-| 66 | 9/26 | FEED | [投稿を見る](https://www.instagram.com/p/DdvZGOVFJ4_/) | 🏋️ 世界中で長く愛され続ける「NAUTILUS（ノーチラス）」 1970年代にア… | 982 | 412 | 13 | 0 | 1 | 0 | 14 |
-| 67 | 9/26 | FEED | [投稿を見る](https://www.instagram.com/p/DdvYS9NFKH_/) | 🔥 世界基準のトレーニングを、宮崎大橋で。 フィットイージー宮崎大橋店では、 韓国… | 1,148 | 569 | 14 | 0 | 0 | 0 | 14 |
-| 68 | 9/19 | FEED | [投稿を見る](https://www.instagram.com/p/DddzgPXEn59/) | 💬 コメントで「F.E」と送ってくれた方へ！ ご挨拶も兼ねて、DMにて フィットイ… | 1,636 | 584 | 10 | 0 | 2 | 0 | 13 |
-| 69 | 9/19 | FEED | [投稿を見る](https://www.instagram.com/p/DddzgNvEijT/) | 💬 コメントで「F.E」と送ってくれた方へ！ ご挨拶も兼ねて、DMにて フィットイ… | 1,467 | 581 | 10 | 2 | 2 | 0 | 15 |
-| 70 | 9/19 | FEED | [投稿を見る](https://www.instagram.com/p/DddzgOKFBsl/) | 💬 コメントで「F.E」と送ってくれた方へ！ ご挨拶も兼ねて、DMにて フィットイ… | 1,482 | 616 | 11 | 4 | 3 | 0 | 19 |
-| 71 | 9/19 | FEED | [投稿を見る](https://www.instagram.com/p/DddzE_DNAVq/) | 💬 コメントで「F.E」と送ってくれた方へ！ ご挨拶も兼ねて、DMにて フィットイ… | 893 | 401 | 7 | 0 | 2 | 0 | 9 |
-| 72 | 9/19 | FEED | [投稿を見る](https://www.instagram.com/p/Dddy3VQt800/) | 💬 コメントで「F.E」と送ってくれた方へ！ ご挨拶も兼ねて、DMにて フィットイ… | 838 | 411 | 8 | 0 | 1 | 0 | 9 |
-| 73 | 9/19 | FEED | [投稿を見る](https://www.instagram.com/p/Dddxv4dNOfH/) | 💬 コメントで「F.E」と送ってくれた方へ！ ご挨拶も兼ねて、DMにて フィットイ… | 838 | 397 | 9 | 2 | 1 | 0 | 12 |
-| 74 | 9/15 | FEED | [投稿を見る](https://www.instagram.com/p/DdSlLtPGcif/) | 🎉 FIT-EASY 宮崎大橋店 NEW OPEN！ いよいよ宮崎大橋店がオープン… | 852 | 401 | 14 | 0 | 2 | 0 | 16 |
-| 75 | 9/15 | FEED | [投稿を見る](https://www.instagram.com/p/DdSlLuQmW68/) | 🎉 FIT-EASY 宮崎大橋店 NEW OPEN！ いよいよ宮崎大橋店がオープン… | 1,182 | 474 | 14 | 0 | 2 | 0 | 16 |
-| 76 | 9/15 | FEED | [投稿を見る](https://www.instagram.com/p/DdSlLt2mXnN/) | 🎉 FIT-EASY 宮崎大橋店 NEW OPEN！ いよいよ宮崎大橋店がオープン… | 705 | 371 | 25 | 0 | 15 | 1 | 41 |
-| 77 | 9/14 | FEED | [投稿を見る](https://www.instagram.com/p/DdO2Dv-JrrI/) | 🎉 お得なキャンペーン実施中！ フィットイージー宮崎市大橋店では、 新規ご入会の方… | 824 | 357 | 6 | 0 | 2 | 0 | 8 |
-| 78 | 9/12 | FEED | [投稿を見る](https://www.instagram.com/p/DdL8O6GtTJC/) | オープン直前の 9/30（水）〜10/12（月）は「お試し無料トライアル」開催！ 予… | 894 | 395 | 7 | 0 | 2 | 0 | 10 |
-| 79 | 9/11 | FEED | [投稿を見る](https://www.instagram.com/p/DdJJmKrNfrC/) | ✨ 9/30 プレオープン!! ✨ 待望の宮崎市のフィットイージー！ 🎉 9/30… | 1,014 | 599 | 11 | 0 | 2 | 1 | 17 |
+| 1 | 12/7 | REELS | [投稿を見る](https://www.instagram.com/reel/DgpA9lkxPV1/) | サンタさん、まさかのジム入会。理由は？🎅💪 FIT-EASY宮崎大橋店で「大喜利… | 355 | 171 | 2 | 0 | 0 | 2 | 4 |
+| 2 | 12/6 | FEED | [投稿を見る](https://www.instagram.com/p/DgmrKNEpCi4/) | ＼FIT-EASY CUP 2027 告知！🔥 お待たせいたしました！ 2027年… | 785 | 307 | 5 | 0 | 0 | 0 | 5 |
+| 3 | 12/5 | REELS | [投稿を見る](https://www.instagram.com/reel/DgkJ4grRYc4/) |  | 611 | 386 | 6 | 0 | 0 | 0 | 6 |
+| 4 | 12/3 | REELS | [投稿を見る](https://www.instagram.com/reel/DgexB50Js5q/) | ＼ ジムで美容まで楽しめるって知ってた？🪞✨ ／ フィットイージー宮崎大橋店の 「… | 1,124 | 646 | 14 | 0 | 2 | 0 | 16 |
+| 5 | 12/3 | REELS | [投稿を見る](https://www.instagram.com/reel/DgevykPRDSB/) | ＼ トレーニングするならフィットイージー！💪 ／ 初心者から上級者まで、快適にトレ… | 1,432 | 937 | 21 | 0 | 0 | 0 | 21 |
+| 6 | 12/1 | FEED | [投稿を見る](https://www.instagram.com/p/DgZcPSBRu2u/) | 【12/12(土)・19(土)は特別無料開放DAY🎉】 「ジムってどんな雰囲気なん… | 850 | 371 | 5 | 0 | 2 | 0 | 7 |
+| 7 | 11/29 | FEED | [投稿を見る](https://www.instagram.com/p/DgUgeuWRvA3/) | 📢【11月入会キャンペーン終了まであと2日‼️】 大好評の11月入会キャンペーンも… | 464 | 211 | 4 | 0 | 0 | 0 | 4 |
+| 8 | 11/28 | FEED | [投稿を見る](https://www.instagram.com/p/DgOt0-jxUxU/) | 【本日開催！】特別無料開放DAYのお知らせ✨ 本日 11月28日(土) は、FIT-… | 560 | 261 | 7 | 0 | 0 | 0 | 7 |
+| 9 | 11/27 | FEED | [投稿を見る](https://www.instagram.com/p/DgOtorDRw2b/) | 向け） 【いよいよ明日開催！】特別無料開放DAYのお知らせ✨ 明日 11月28日(土… | 692 | 315 | 7 | 0 | 1 | 0 | 8 |
+| 10 | 11/23 | REELS | [投稿を見る](https://www.instagram.com/reel/DgEsgb_xrXE/) | 🐰 うさぎをさがしてね！👀 FIT-EASYの館内に、うさぎたちが遊びに来たみた… | 1,641 | 756 | 31 | 0 | 0 | 0 | 31 |
+| 11 | 11/21 | FEED | [投稿を見る](https://www.instagram.com/p/DgAFUv0NGuH/) | 🎉 11月28日（土）特別無料開放のお知らせ！ FIT-EASY宮崎大橋店では、1… | 1,059 | 553 | 10 | 0 | 1 | 0 | 11 |
+| 12 | 11/20 | FEED | [投稿を見る](https://www.instagram.com/p/Df9NVa0tUV3/) | 最近寒くなってきましたが、みなさんいかがお過ごしですか？❄️ FIT-EASY宮崎大… | 933 | 417 | 14 | 0 | 1 | 0 | 15 |
+| 13 | 11/20 | FEED | [投稿を見る](https://www.instagram.com/p/Df8xUwvRQHu/) | カラオケルームに、サボンムスクのディフューザーを置きました🎤🌿 次にご利用の際は… | 522 | 217 | 7 | 0 | 0 | 0 | 7 |
+| 14 | 11/19 | FEED | [投稿を見る](https://www.instagram.com/p/Df6Q61HkT32/) | 💪 知っているだけで差がつく！筋トレ豆知識3選！ 🧠✨ こんにちは！ FIT-E… | 830 | 292 | 8 | 0 | 1 | 0 | 9 |
+| 15 | 11/18 | REELS | [投稿を見る](https://www.instagram.com/reel/Df3hq7IN_Ps/) | 📣爆速店内紹介 店内を一周してみました✨ こんなにたくさんマシンがあるんです…‼️… | 1,900 | 969 | 20 | 0 | 1 | 1 | 23 |
+| 16 | 11/16 | FEED | [投稿を見る](https://www.instagram.com/p/DfyYInKRKwX/) | 【保存版📍宮崎大橋店の館内ガイド】 「使ってみたい設備はどこ？」 「この番号のマシ… | 687 | 288 | 8 | 0 | 0 | 0 | 8 |
+| 17 | 11/15 | FEED | [投稿を見る](https://www.instagram.com/p/DftL_2Bt3el/) | 💪毎週水曜・土曜は筋トレセミナー！ 「このフォームで合ってる？」 「マシンの使い方… | 656 | 292 | 9 | 0 | 1 | 0 | 10 |
+| 18 | 11/15 | FEED | [投稿を見る](https://www.instagram.com/p/Dfv1ZRitHId/) | . 11/28(土)にマシンを無料開放しています🔥 たくさんの方に会えますことを心… | 1,434 | 489 | 11 | 0 | 0 | 0 | 12 |
+| 19 | 11/14 | FEED | [投稿を見る](https://www.instagram.com/p/DftKgRDx3TU/) | 📣本日開催！特別無料開放DAY💚 本日11月14日（土）は FIT-EASY宮崎… | 624 | 294 | 5 | 0 | 0 | 0 | 5 |
+| 20 | 11/13 | FEED | [投稿を見る](https://www.instagram.com/p/Dfq9TI8NsCd/) | 📣いよいよ明日！無料開放DAY💚 11月14日（土）は、FIT-EASY宮崎大橋… | 824 | 377 | 6 | 0 | 0 | 1 | 9 |
+| 21 | 11/11 | FEED | [投稿を見る](https://www.instagram.com/p/DflzVCzH18t/) | 【保存版📍宮崎大橋店の館内ガイド】 「使ってみたい設備はどこ？」 「この番号のマシ… | 1,895 | 692 | 16 | 0 | 3 | 0 | 19 |
+| 22 | 11/10 | REELS | [投稿を見る](https://www.instagram.com/reel/DfjtnjkNyIP/) | 14日土曜日、10：00〜20：00まで無料開放しています！ 皆様のご来店お待ちして… | 1,448 | 943 | 16 | 0 | 2 | 0 | 18 |
+| 23 | 11/8 | FEED | [投稿を見る](https://www.instagram.com/p/DfemLP0tRWa/) | 📣【11/14（土）・28（土）はマシン無料開放！】 非会員様も、ジムのマシンを無… | 863 | 418 | 5 | 0 | 0 | 0 | 6 |
+| 24 | 11/8 | REELS | [投稿を見る](https://www.instagram.com/reel/DfeIuLyR3Sc/) | こんにちは！fiteasy宮崎大橋店です！ 今日11月8日はVIVANT最終回という… | 1,895 | 1,253 | 28 | 0 | 3 | 0 | 35 |
+| 25 | 11/8 | FEED | [投稿を見る](https://www.instagram.com/p/Dfd-D_BRr16/) | ・ 11/14(土).28(土)の2日間マシンを無料開放しています🔥 これを機に一… | 863 | 434 | 7 | 0 | 1 | 0 | 8 |
+| 26 | 11/6 | FEED | [投稿を見る](https://www.instagram.com/p/DfYxMTkmIIn/) | 📣【11/14（土）・28（土）はマシン無料開放！】 非会員様も、ジムのマシンを無… | 695 | 331 | 5 | 0 | 1 | 0 | 6 |
+| 27 | 11/6 | FEED | [投稿を見る](https://www.instagram.com/p/DfYxMOjmJdj/) | 📣【11/14（土）・28（土）はマシン無料開放！】 非会員様も、ジムのマシンを無… | 662 | 328 | 6 | 0 | 1 | 0 | 8 |
+| 28 | 11/6 | FEED | [投稿を見る](https://www.instagram.com/p/DfYxMNWmDvf/) | 📣【11/14（土）・28（土）はマシン無料開放！】 非会員様も、ジムのマシンを無… | 534 | 273 | 3 | 0 | 1 | 0 | 4 |
+| 29 | 11/5 | FEED | [投稿を見る](https://www.instagram.com/p/DfWjkZYtSIe/) | ＼ジムデビューにうれしいプレゼント🎁／ ご入会いただいた方に ✨FIT-EASYオ… | 1,285 | 431 | 14 | 0 | 1 | 0 | 15 |
+| 30 | 11/4 | FEED | [投稿を見る](https://www.instagram.com/p/DfUC_ZvNatW/) | #フィットイージー #宮崎 #ジム #筋トレ #サウナ | 1,931 | 619 | 27 | 0 | 0 | 0 | 27 |
+| 31 | 11/3 | FEED | [投稿を見る](https://www.instagram.com/p/DfRJvoutxlA/) | 明日17時30分頃からトレーニングセミナーを開催いたします✨ スタッフがマシンの使い… | 770 | 305 | 3 | 0 | 0 | 0 | 4 |
+| 32 | 11/3 | FEED | [投稿を見る](https://www.instagram.com/p/DfQ-aD8N1JX/) | テレビで取材していただきました📺✨ FIT-EASY 宮崎大橋店の魅力をたっぷりと… | 1,226 | 579 | 16 | 0 | 1 | 0 | 19 |
+| 33 | 11/2 | FEED | [投稿を見る](https://www.instagram.com/p/DfOnSkrGPzQ/) | 📺✨ テレビ放送のお知らせ！ なんと！フィットイージー宮崎大橋店が MRT宮崎放送… | 997 | 479 | 13 | 0 | 2 | 1 | 17 |
+| 34 | 11/2 | FEED | [投稿を見る](https://www.instagram.com/p/DfOYvCZNu1j/) | 【女性専用エリアへの男性スタッフ等の入室について】 いつもFIT-EASY宮崎大橋店… | 689 | 344 | 5 | 0 | 0 | 0 | 5 |
+| 35 | 11/2 | FEED | [投稿を見る](https://www.instagram.com/p/DfOYqRGNxMl/) | 【女性予約制個室をご利用の皆さまへ🌿】 いつもFIT-EASY宮崎大橋店をご利用い… | 577 | 283 | 3 | 0 | 0 | 0 | 3 |
+| 36 | 11/1 | FEED | [投稿を見る](https://www.instagram.com/p/DfMhp3FNlmh/) | 🍁11月 入会キャンペーン🍁 FIT-EASY宮崎大橋店で、秋からジム習慣をはじ… | 1,083 | 397 | 15 | 0 | 1 | 1 | 18 |
+| 37 | 10/31 | REELS | [投稿を見る](https://www.instagram.com/reel/DfKIDFTNjzz/) |  | 577 | 430 | 7 | 0 | 1 | 0 | 8 |
+| 38 | 10/30 | REELS | [投稿を見る](https://www.instagram.com/reel/DfHX582NP0o/) | 📣 特別入会キャンペーン実施中！💪✨ フィットイージー宮崎大橋店では、お得に入会… | 1,949 | 926 | 22 | 0 | 2 | 0 | 25 |
+| 39 | 10/28 | REELS | [投稿を見る](https://www.instagram.com/reel/DfCQjjCNCG5/) | FIT-EASYvlog ~♪ 今日はFIT-EASY宮崎大橋店で過ごす1日をVlo… | 916 | 555 | 10 | 0 | 0 | 0 | 10 |
+| 40 | 10/24 | FEED | [投稿を見る](https://www.instagram.com/p/De32cIlmIKL/) | 🔥 永久割キャンペーン終了間近！！ 🔥 フィットイージー宮崎大橋店からのお知らせ… | 760 | 354 | 6 | 0 | 1 | 2 | 10 |
+| 41 | 10/24 | FEED | [投稿を見る](https://www.instagram.com/p/De32U32GCC1/) | 🔥 今なら最大17,886円が0円に！！ 🔥 フィットイージー宮崎大橋店から超お… | 833 | 390 | 8 | 0 | 2 | 2 | 13 |
+| 42 | 10/24 | FEED | [投稿を見る](https://www.instagram.com/p/De32U6MmP5O/) | 🚨 10月31日まで！入会するなら今がチャンス！ 🚨 フィットイージー宮崎大橋店… | 797 | 386 | 7 | 0 | 0 | 0 | 8 |
+| 43 | 10/23 | REELS | [投稿を見る](https://www.instagram.com/reel/De1dmJgNGyC/) | サウナに新アイテム〜！✌️ | 2,573 | 1,501 | 13 | 0 | 1 | 0 | 15 |
+| 44 | 10/23 | REELS | [投稿を見る](https://www.instagram.com/reel/De1YwrbN0c8/) | マシンの紹介です🙌🙌🙌🙌 | 1,993 | 955 | 20 | 0 | 0 | 0 | 20 |
+| 45 | 10/22 | REELS | [投稿を見る](https://www.instagram.com/reel/DeyRtp5xtoS/) | コメントでジムマシンの使い方わからなかったエピソードトーク教えて | 2,662 | 1,366 | 14 | 0 | 1 | 0 | 15 |
+| 46 | 10/22 | REELS | [投稿を見る](https://www.instagram.com/reel/DeyO3WlRLJ_/) | ここ、実はジムなんです。🧖‍♂️✨ フィットイージー宮崎大橋店のサウナをご紹介🎥… | 933 | 565 | 12 | 0 | 1 | 0 | 13 |
+| 47 | 10/21 | FEED | [投稿を見る](https://www.instagram.com/p/DewLaacNJzS/) |  | 788 | 361 | 7 | 0 | 0 | 0 | 7 |
+| 48 | 10/20 | REELS | [投稿を見る](https://www.instagram.com/reel/Detp08QNj41/) | ご使用後は、必ず元の位置にお戻しください。 皆さまが気持ちよくご利用いただけるよう、… | 1,988 | 1,090 | 14 | 0 | 1 | 1 | 16 |
+| 49 | 10/20 | REELS | [投稿を見る](https://www.instagram.com/reel/DetoWDKN11e/) | 🏋️‍♂️✨ FIT-EASY 宮崎大橋店 トレーニングだけじゃない！ 楽しみなが… | 2,539 | 1,211 | 28 | 0 | 1 | 0 | 29 |
+| 50 | 10/18 | FEED | [投稿を見る](https://www.instagram.com/p/Deob9qMtMHL/) | トイレのご利用についてのお願い いつもフィットイージーをご利用いただき、誠にありがと… | 806 | 402 | 5 | 0 | 0 | 0 | 5 |
+| 51 | 10/18 | REELS | [投稿を見る](https://www.instagram.com/reel/DeoWAjnxT3Q/) | こんにちは！フィットイージー宮崎大橋店です！ 🥤 今回はプロテインサーバーの使い方… | 1,138 | 783 | 8 | 0 | 0 | 0 | 9 |
+| 52 | 10/14 | FEED | [投稿を見る](https://www.instagram.com/p/DeeLi49n-3E/) | 📢女性会員の皆様に嬉しいお知らせです✨ ヘアアイロン導入しました！ トレーニング後… | 1,690 | 556 | 14 | 0 | 0 | 0 | 14 |
+| 53 | 10/14 | REELS | [投稿を見る](https://www.instagram.com/reel/Ded8u8Hx6hA/) | フィットイージー宮崎大橋店です✨ 今回はフィットビューティーのフォトケアの使用動画で… | 995 | 581 | 14 | 0 | 1 | 0 | 15 |
+| 54 | 10/14 | REELS | [投稿を見る](https://www.instagram.com/reel/Ded6giiRF3t/) | こんにちは！フィットイージー宮崎大橋店です✨ 今回はフィットビューティーのニードルヘ… | 827 | 555 | 7 | 0 | 0 | 0 | 7 |
+| 55 | 10/13 | FEED | [投稿を見る](https://www.instagram.com/p/DebZWUKxEdr/) | 🔥Tバーローイングマシン導入🔥 フィットイージー宮大橋店では、Tバーローイングマ… | 1,980 | 1,044 | 29 | 0 | 1 | 0 | 30 |
+| 56 | 10/12 | REELS | [投稿を見る](https://www.instagram.com/reel/DeYUKaFRWYK/) | 10月13日open！！ #フィットイージー #フィットイージー宮崎大橋店 | 1,788 | 929 | 23 | 0 | 1 | 1 | 25 |
+| 57 | 10/12 | FEED | [投稿を見る](https://www.instagram.com/p/DeYSmBOkfqi/) | fiteasy_miyazakiohashi こんにちは🌞 フィットイージー宮崎大… | 1,770 | 564 | 13 | 0 | 6 | 0 | 19 |
+| 58 | 10/4 | REELS | [投稿を見る](https://www.instagram.com/reel/DeDdLSSp_Bb/) | 🔥 BULL（ブル）のパワーラックを導入！ 🔥 フィットイージー宮崎大橋店では、… | 1,460 | 716 | 21 | 0 | 0 | 0 | 21 |
+| 59 | 10/4 | REELS | [投稿を見る](https://www.instagram.com/reel/DeDdCKSpdW4/) | 🔥 最新のSTAR TRAC（スタートラック）トレッドミル導入！ 🔥 フィットイ… | 1,092 | 621 | 10 | 0 | 0 | 2 | 13 |
+| 60 | 10/4 | REELS | [投稿を見る](https://www.instagram.com/reel/DeDc99FJQUc/) | 🔥 NAUTILUS（ノーチラス）マシン導入 🔥 フィットイージー宮崎大橋店では… | 1,260 | 736 | 11 | 0 | 4 | 0 | 15 |
+| 61 | 10/3 | REELS | [投稿を見る](https://www.instagram.com/reel/DeAzVI6N9CJ/) | 背中を追い込むなら、これ🔥 「M-TORTURE HIGH ROW」は、上から引き… | 1,622 | 1,000 | 15 | 0 | 2 | 0 | 17 |
+| 62 | 10/3 | REELS | [投稿を見る](https://www.instagram.com/reel/DeAzI1ht1Uc/) | 脚を本気で鍛えるなら🔥 M-TORTURE HACK SQUAT ハックスクワット… | 1,240 | 667 | 19 | 0 | 0 | 0 | 19 |
+| 63 | 10/3 | REELS | [投稿を見る](https://www.instagram.com/reel/DeAy2DGNBJ6/) | 胸の上部を狙って鍛えるなら🔥 M-TORTURE INCLINE CHEST PR… | 979 | 649 | 15 | 0 | 1 | 0 | 17 |
+| 64 | 10/2 | REELS | [投稿を見る](https://www.instagram.com/reel/Dd-Y1PnJgZ2/) | 🔥 PEC DEC FLY & REAR DELTOID 🔥 1台で胸と肩の後ろ… | 1,126 | 696 | 19 | 0 | 2 | 0 | 22 |
+| 65 | 10/2 | REELS | [投稿を見る](https://www.instagram.com/reel/Dd-Yx_KJjTn/) | 🔥 SEATED CHEST PRESS 🔥 胸をしっかり鍛えたい方におすすめの… | 1,119 | 737 | 15 | 0 | 2 | 0 | 18 |
+| 66 | 10/2 | REELS | [投稿を見る](https://www.instagram.com/reel/Dd-YwAjJceX/) | 🔥 STANDING LATERAL RAISE 🔥 肩を集中的に鍛えられる「ス… | 1,031 | 651 | 20 | 0 | 1 | 0 | 21 |
+| 67 | 9/26 | FEED | [投稿を見る](https://www.instagram.com/p/DdvZU6mFMMA/) | 🔥 こだわりのトレーニング環境を宮崎大橋に。 フィットイージー宮崎大橋店では、目的… | 917 | 466 | 10 | 0 | 0 | 0 | 10 |
+| 68 | 9/26 | FEED | [投稿を見る](https://www.instagram.com/p/DdvZGOVFJ4_/) | 🏋️ 世界中で長く愛され続ける「NAUTILUS（ノーチラス）」 1970年代にア… | 983 | 413 | 14 | 0 | 1 | 0 | 15 |
+| 69 | 9/26 | FEED | [投稿を見る](https://www.instagram.com/p/DdvYS9NFKH_/) | 🔥 世界基準のトレーニングを、宮崎大橋で。 フィットイージー宮崎大橋店では、 韓国… | 1,149 | 575 | 15 | 0 | 0 | 0 | 15 |
+| 70 | 9/19 | FEED | [投稿を見る](https://www.instagram.com/p/DddzgPXEn59/) | 💬 コメントで「F.E」と送ってくれた方へ！ ご挨拶も兼ねて、DMにて フィットイ… | 1,637 | 585 | 11 | 0 | 2 | 0 | 14 |
+| 71 | 9/19 | FEED | [投稿を見る](https://www.instagram.com/p/DddzgNvEijT/) | 💬 コメントで「F.E」と送ってくれた方へ！ ご挨拶も兼ねて、DMにて フィットイ… | 1,468 | 583 | 11 | 2 | 2 | 0 | 16 |
+| 72 | 9/19 | FEED | [投稿を見る](https://www.instagram.com/p/DddzgOKFBsl/) | 💬 コメントで「F.E」と送ってくれた方へ！ ご挨拶も兼ねて、DMにて フィットイ… | 1,483 | 617 | 12 | 4 | 3 | 0 | 20 |
+| 73 | 9/19 | FEED | [投稿を見る](https://www.instagram.com/p/DddzE_DNAVq/) | 💬 コメントで「F.E」と送ってくれた方へ！ ご挨拶も兼ねて、DMにて フィットイ… | 895 | 402 | 8 | 0 | 2 | 0 | 10 |
+| 74 | 9/19 | FEED | [投稿を見る](https://www.instagram.com/p/Dddy3VQt800/) | 💬 コメントで「F.E」と送ってくれた方へ！ ご挨拶も兼ねて、DMにて フィットイ… | 839 | 412 | 9 | 0 | 1 | 0 | 10 |
+| 75 | 9/19 | FEED | [投稿を見る](https://www.instagram.com/p/Dddxv4dNOfH/) | 💬 コメントで「F.E」と送ってくれた方へ！ ご挨拶も兼ねて、DMにて フィットイ… | 839 | 398 | 10 | 2 | 1 | 0 | 13 |
+| 76 | 9/15 | FEED | [投稿を見る](https://www.instagram.com/p/DdSlLtPGcif/) | 🎉 FIT-EASY 宮崎大橋店 NEW OPEN！ いよいよ宮崎大橋店がオープン… | 853 | 402 | 15 | 0 | 2 | 0 | 17 |
+| 77 | 9/15 | FEED | [投稿を見る](https://www.instagram.com/p/DdSlLuQmW68/) | 🎉 FIT-EASY 宮崎大橋店 NEW OPEN！ いよいよ宮崎大橋店がオープン… | 1,183 | 475 | 15 | 0 | 2 | 0 | 17 |
+| 78 | 9/15 | FEED | [投稿を見る](https://www.instagram.com/p/DdSlLt2mXnN/) | 🎉 FIT-EASY 宮崎大橋店 NEW OPEN！ いよいよ宮崎大橋店がオープン… | 706 | 371 | 26 | 0 | 15 | 1 | 42 |
+| 79 | 9/14 | FEED | [投稿を見る](https://www.instagram.com/p/DdO2Dv-JrrI/) | 🎉 お得なキャンペーン実施中！ フィットイージー宮崎市大橋店では、 新規ご入会の方… | 825 | 359 | 7 | 0 | 2 | 0 | 9 |
+| 80 | 9/12 | FEED | [投稿を見る](https://www.instagram.com/p/DdL8O6GtTJC/) | オープン直前の 9/30（水）〜10/12（月）は「お試し無料トライアル」開催！ 予… | 895 | 396 | 8 | 0 | 2 | 0 | 11 |
+| 81 | 9/11 | FEED | [投稿を見る](https://www.instagram.com/p/DdJJmKrNfrC/) | ✨ 9/30 プレオープン!! ✨ 待望の宮崎市のフィットイージー！ 🎉 9/30… | 1,015 | 600 | 12 | 0 | 2 | 1 | 18 |
 
 > 数値が取得できない項目は「-」と表示します。詳細データは `instagram-insights.csv` に保存されています。
