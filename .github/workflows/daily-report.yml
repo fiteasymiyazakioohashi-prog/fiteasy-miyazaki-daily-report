@@ -10,6 +10,7 @@ on:
         default: owner
         type: choice
         options:
+          - collect_only
           - late_and_owner
           - owner
           - others
@@ -42,7 +43,7 @@ jobs:
           appendFileSync(process.env.GITHUB_OUTPUT, `collected=${Boolean(history[day]?.sentAt)}\n`);
           NODE
       - name: Collect daily counters
-        if: steps.daily.outputs.collected != 'true'
+        if: inputs.recipient_scope == 'collect_only' || steps.daily.outputs.collected != 'true'
         env:
           DRY_RUN: "1"
           MEMBERS_ENDPOINT: ${{ secrets.MEMBERS_ENDPOINT }}
@@ -51,8 +52,11 @@ jobs:
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           TIKTOK_USERNAME: ${{ vars.TIKTOK_USERNAME }}
         run: node src/index.mjs
+      - name: Show collected counters
+        if: inputs.recipient_scope == 'collect_only'
+        run: cat data/latest.json
       - name: Persist latest counters
-        if: steps.daily.outputs.collected != 'true'
+        if: inputs.recipient_scope != 'collect_only' && steps.daily.outputs.collected != 'true'
         run: |
           git config user.name "daily-report-bot"
           git config user.email "daily-report-bot@users.noreply.github.com"
@@ -60,6 +64,7 @@ jobs:
           git diff --cached --quiet || git commit -m "chore: update daily report counters"
           git push
       - name: Publish snapshot and send the same attendance report
+        if: inputs.recipient_scope != 'collect_only'
         env:
           LINEWORKS_CLIENT_ID: ${{ secrets.LINEWORKS_CLIENT_ID }}
           LINEWORKS_CLIENT_SECRET: ${{ secrets.LINEWORKS_CLIENT_SECRET }}
@@ -134,7 +139,7 @@ jobs:
           }
           NODE
       - name: Persist delivery receipt even if sending fails
-        if: always()
+        if: always() && inputs.recipient_scope != 'collect_only'
         run: |
           if [ -f data/delivery-status.json ]; then
             git config user.name "daily-report-bot"
