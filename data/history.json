@@ -512,5 +512,15 @@
     "tiktokPostsToday": null,
     "sentAt": "2026-12-23T10:00:43.590Z",
     "collectedAt": "2026-12-23T10:00:43.590Z"
+  },
+  "2026-12-24": {
+    "instagramFollowing": 2269,
+    "instagramFollowers": 1000,
+    "instagramPostsToday": 0,
+    "instagramStoriesToday": 2,
+    "tiktokFollowers": 454,
+    "tiktokPostsToday": 0,
+    "sentAt": "2026-12-24T10:00:43.069Z",
+    "collectedAt": "2026-12-24T10:00:43.069Z"
   }
 }
