@@ -243,5 +243,10 @@
     "status": "sent",
     "attemptedAt": "2026-12-31T10:01:04.388Z",
     "sentAt": "2026-12-31T10:01:07.623Z"
+  },
+  "2027-01-01:late_and_owner": {
+    "status": "sent",
+    "attemptedAt": "2027-01-01T10:01:09.254Z",
+    "sentAt": "2027-01-01T10:01:12.457Z"
   }
 }
